@@ -9,6 +9,10 @@ the final words, "took your whole stop".
 
 import os
 
+# Revised wording: opening with "Sorry, I saw you waving" makes the bus
+# admit the wave and sound sheepish from the first word; "your whole
+# stop" (not "the whole bus stop") makes the loss belong to the rider.
+# Written exactly as-is, with no trailing newline or second sentence.
 ENTRY = (
     "Sorry, I saw you waving, but the man behind the driver picked "
     "that exact moment to ask if we go to the airport, and answering "
